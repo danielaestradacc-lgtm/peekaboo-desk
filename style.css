@@ -93,6 +93,22 @@ section {
     line-height: 24px;
 }
 
+#coffee figure {
+    position: absolute;
+    top: 0;
+    right: 25px;
+    width: 100px;
+    height: 100px;
+    margin: 0;
+}
+
+#coffee img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
 article,
 figure {
     margin: 0;
@@ -119,11 +135,18 @@ figure img {
     height: 150px;
     object-fit: cover;
     display: block;
-    margin: 10px 0 4px 10px;
+    margin: 10px 10px 4px 10px;
+}
+
+#right-drawer figure img {
+    width: 100%;
+    height: 180px;
+    margin: 0;
+    transform: rotate(6deg);
 }
 
 figcaption {
-    font-size: 0.8rem;
+    font-size: 0.7rem;
     margin-top: 4px;
 }
 
@@ -170,4 +193,26 @@ figcaption {
 
 #left-drawer:hover {
     transform: translateX(-225px);
+}
+
+#bottom-drawer {
+    top: 120px;
+    left: 50px;
+    width: 390px;
+    height: 185px;
+}
+
+#bottom-drawer:hover {
+    transform: translateY(168px);
+}
+
+#right-drawer {
+    top: 25px;
+    right: -12px;
+    width: 240px;
+    height: 240px;
+}
+
+#right-drawer:hover {
+    transform: translateX(225px);
 }
